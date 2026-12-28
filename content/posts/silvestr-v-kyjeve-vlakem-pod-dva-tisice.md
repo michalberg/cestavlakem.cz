@@ -41,4 +41,4 @@ Z Košic je pak možnost jet rovnou do Brna, 17:16 odjíždí nejprve Regiojet 
 
 <p>Pokud se na Silvestr do Kyjeva vydáte, ozvěte se s svými zkušenostmi z cesty!</p>
 
-<p><em>Foto: <a href="https://en.wikipedia.org/wiki/Kyiv-Passazhyrskiy_Railway_station#/media/File:%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%9A%D0%B8%D0%B5%D0%B2_%D1%81_%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D0%B0.JPG">wikipedia</a></em></p>
+<p><em>Foto: Artemco, <a href="https://en.wikipedia.org/wiki/Kyiv-Passazhyrskiy_Railway_station#/media/File:%D0%92%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_%D0%9A%D0%B8%D0%B5%D0%B2_%D1%81_%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D0%B0.JPG">wikipedia</a></em></p>
