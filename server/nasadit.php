@@ -36,7 +36,7 @@ function stahni($url, $soubor = null) {
     }
     $vysledek = curl_exec($c);
     $chyba = curl_error($c);
-    curl_close($c);
+    $c = null;
     if ($soubor !== null) fclose($f);
     if ($vysledek === false) konec(502, 'Stažení z GitHubu selhalo: ' . $chyba);
     return $vysledek;
