@@ -18,8 +18,8 @@ cover:
 <p>Co dělat, pokud jste si jízdenku z Prahy nestihli koupit včas a eshop Českých drah vám nabízí už jen normální mezinárodní tarif, tedy cenu za 5000 Kč a více? Zkuste tento fígl: namísto cesty z Prahy do Bruselu zadejte cestu <b>Plzeň &#8211; Brusel</b> nebo <b>Ústí nad Labem &#8211; Brusel</b>. Tato spojení jsou téměř vždy dostupná za zmíněnou extra výhodnout cenu pod 500 Kč, a cena za samostatnou jízdenku z Prahy či jiného místa ČR do Plzně nebo Ústí nad Labem je už potom v celkových nákladech zanedbatelná.</p>
 
 <p>Jízdenku je nutné koupit na <a href="http://cd.cz">eshopu Českých drah</a>, při nákupu u pokladny je příplatek 50 Kč. </p>
-<img loading="lazy" src="/wp-content/uploads/2018/02/Sni%CC%81mek-obrazovky-2018-02-10-v-11.22.52.png" alt="" width="725" height="413" class="aligncenter size-full wp-image-204" />
-<img loading="lazy" src="/wp-content/uploads/2018/02/Sni%CC%81mek-obrazovky-2018-02-10-v-12.22.28.png" alt="" width="720" height="368" class="aligncenter size-full wp-image-205" />
+<img loading="lazy" src="/wp-content/uploads/2018/02/Snimek-obrazovky-2018-02-10-v-11.22.52.png" alt="" width="725" height="413" class="aligncenter size-full wp-image-204" />
+<img loading="lazy" src="/wp-content/uploads/2018/02/Snimek-obrazovky-2018-02-10-v-12.22.28.png" alt="" width="720" height="368" class="aligncenter size-full wp-image-205" />
 
 <p>Jízdenky pro cestu zpět jsou k dispozici také v režimu &#8222;Včasná jízdenka Evropa&#8220;, a pokud již trasa Brusel &#8211; Praha nenabízí žádnou výhodnou cenu, zkuste opět vyhledat Brusel &#8211; Plzeň nebo Brusel &#8211; Ústí nad Labem, tyto jízdenky obvykle za nízkou cenu dostupné jsou.</p>
 

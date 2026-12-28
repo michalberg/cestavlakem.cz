@@ -16,10 +16,10 @@ cover:
 <p>Zatímto běžná &#8222;Včasná jízdenka Evropa&#8220; od Českých drah pro trasu Brno &#8211; Lublaň stojí 751 Kč a na zpáteční cestu ji v eshopu Českých drah téměř neseženete, kombinací koupě jízdenek na webu ČD a na webu rakouských drah ÖBB se můžete dostat na cenu pod 600 korun a navíc s bezproblémovým výběrem data cesty. Můžete si tak udělat výlet do tohoto sympatického města téměř kdykoli.</p>
 
 <p>Klíčovým místem pro cestu vlakem do slovinské Lublaně, ale také do dalších míst v této části Evropy (Benátky, Istrie, Záhřeb), je Villach. Korutanské město je důležitým dopravním uzlem a pro nás má tu výhodu, že se do něj dá dostat z Brna s jedním přestupem ve Vídni za 363 Kč &#8211; pokud si koupíte &#8222;Včasnou jízdenku Evropa&#8220; (tedy nákup jen online a s dostatečným předstihem, jízdenka platí pouze pro konkrétní vlak).</p>
-<img loading="lazy" src="/wp-content/uploads/2018/02/Sni%CC%81mek-obrazovky-2018-02-21-v-21.28.38.png" alt="" width="705" height="311" class="aligncenter size-full wp-image-218" />
+<img loading="lazy" src="/wp-content/uploads/2018/02/Snimek-obrazovky-2018-02-21-v-21.28.38.png" alt="" width="705" height="311" class="aligncenter size-full wp-image-218" />
 
 <p>Z Villachu je pak na <a href="http://tickets.oebb.at/en/ticket">webu rakouských drah</a> možné využít nabídku ÖBB SparSchiene &#8211; což je rakouský ekvivalent včasné jízdenky Evropa &#8211; a za pouhých 9 euro (tedy zhruba 228 Kč) dojet přímým vlakem až do slovinské Lublaně. Celková cena bude tedy zhruba 591 Kč, pro cestu z Prahy či Ostravy pak přidejte zhruba 200 Kč za jízdenku do Brna.</p>
-<img loading="lazy" src="/wp-content/uploads/2018/02/Sni%CC%81mek-obrazovky-2018-02-21-v-21.27.19.png" alt="" width="682" height="392" class="aligncenter size-full wp-image-219" />
+<img loading="lazy" src="/wp-content/uploads/2018/02/Snimek-obrazovky-2018-02-21-v-21.27.19.png" alt="" width="682" height="392" class="aligncenter size-full wp-image-219" />
 
 <p>Za stejnou cenu je možné koupit i lístek pro cestu zpět. Jízdenku ÖBB SparSchiene je vhodné kupovat zhruba s jedno až dvouměsíčním předstihem, následně po vyprodání těch nejlevnějších se její cena zvedá na 17 euro.</p>
 

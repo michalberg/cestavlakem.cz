@@ -23,17 +23,17 @@ aliases: ["/na-jaka-odskodneni-mate-narok-pri-zpozdeni-u-ceskych-drah/"]
 
 <ul><li>nefunkční klimatizace či topení</li><li>nejde wifi či zásuvka</li><li>není řazený vůz 1. třídy, přestože by měl být</li><li>je méně vozů než je plánováno a vy po cestě stojíte<br>= nárok na dobropis v hodnotě 30 Kč.<br></li></ul>
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="475" src="/wp-content/uploads/2022/11/Sni%CC%81mek-obrazovky-2022-11-04-v-11.25.54-1024x475.png" alt="" class="wp-image-367" /></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="475" src="/wp-content/uploads/2022/11/Snimek-obrazovky-2022-11-04-v-11.25.54-1024x475.png" alt="" class="wp-image-367" /></figure>
 
 <p>Pozor: pokud není řazen vůz 1. třídy, máte navíc nárok na vrácení rozdílu ceny mezi 1. a 2. třídou. Nenechte se tedy odbýt jen těmi 30 Kč, nicméně pro uplatnění tohoto nároku potřebujete potvrzení (může posloužit ten kupon). </p>
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="238" src="/wp-content/uploads/2022/11/Sni%CC%81mek-obrazovky-2022-11-04-v-11.07.49-1024x238.png" alt="" class="wp-image-368" /></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="238" src="/wp-content/uploads/2022/11/Snimek-obrazovky-2022-11-04-v-11.07.49-1024x238.png" alt="" class="wp-image-368" /></figure>
 
 <p>Obecně je známo, že máte nárok na náhradní přepravu do cílového místa, pokud už žádný další vlak nejede, například autobusem nebo taxi. Výjimečně je také možné získat voucher na ubytování, pokud náhradní dopravu není možné zajistit.</p>
 
 <p>Při zpoždění při odjezdu nad 60 minut máte také nárok na občerstvení, pokud je ve vlaku nebo stanici jej možné poskytnout, zpravidla se poskytuje formou voucheru. </p>
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="400" src="/wp-content/uploads/2022/11/Sni%CC%81mek-obrazovky-2022-11-04-v-11.59.27-1024x400.png" alt="" class="wp-image-369" /></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="400" src="/wp-content/uploads/2022/11/Snimek-obrazovky-2022-11-04-v-11.59.27-1024x400.png" alt="" class="wp-image-369" /></figure>
 
 <p>Máte nárok vrátit celé jízdné, pokud je na odjezdu vlak opožděn tak, že lze předpokládat ztrátu přípoje v přestupní stanici nebo že příjezd do cílové stanice uvedené na dokladu bude o 60 a více minut později nebo pokud zpoždění vlaku na odjezdu dosáhne 30 a více minut.</p>
 
@@ -58,7 +58,7 @@ aliases: ["/na-jaka-odskodneni-mate-narok-pri-zpozdeni-u-ceskych-drah/"]
 
 <p>Na cd.cz pokud máte možnost vrátit doklad skrze <strong>Historii nákupů</strong> ve svém uživatelském účtu, nebo pokud jste kupovali bez registrace, tak na <a href="https://www.cd.cz/eshop/vraceni-a-vymena/">https://www.cd.cz/eshop/vraceni-a-vymena/</a><br></p>
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="736" src="/wp-content/uploads/2022/11/Sni%CC%81mek-obrazovky-2022-11-04-v-11.52.59-1024x736.png" alt="" class="wp-image-375" /></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="736" src="/wp-content/uploads/2022/11/Snimek-obrazovky-2022-11-04-v-11.52.59-1024x736.png" alt="" class="wp-image-375" /></figure>
 
 <p>Jak to dělat u jízdenek koupených jinde než online <a href="https://www.cd.cz/typy-jizdenek/odskodneni-reklamace-a-vymeny/-26400/">najdete na webu cd.cz </a></p>
 

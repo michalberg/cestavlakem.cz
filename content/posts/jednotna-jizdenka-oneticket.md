@@ -5,7 +5,7 @@ slug: "jednotna-jizdenka-oneticket"
 author: "Michal Berg"
 category: ["Vlakem po Česku"]
 cover:
-  image: "/wp-content/uploads/2021/05/Sni%CC%81mek-obrazovky-2021-05-19-v-22.49.43.png"
+  image: "/wp-content/uploads/2021/05/Snimek-obrazovky-2021-05-19-v-22.49.43.png"
 aliases: ["/jednotna-jizdenka-oneticket-cz-kdy-se-vyplati/"]
 ---
 
