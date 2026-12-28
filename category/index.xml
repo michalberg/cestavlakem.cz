@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>category on Cesta vlakem</title>
+		<link>https://cestavlakem.cz/category/</link>
+		<description>Recent content in category on Cesta vlakem</description>
+		<generator>Hugo</generator>
+		<language>cs-CZ</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 19 Dec 2025 14:38:25 +0100</lastBuildDate>
+		
+			<atom:link href="https://cestavlakem.cz/category/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Vlakem po Česku</title>
+				<link>https://cestavlakem.cz/category/vlakem-po-cesku/</link>
+				<pubDate>Fri, 19 Dec 2025 14:38:25 +0100</pubDate>
+				<guid>https://cestavlakem.cz/category/vlakem-po-cesku/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Vlakem po Evropě</title>
+				<link>https://cestavlakem.cz/category/vlakem-po-evrope/</link>
+				<pubDate>Sat, 10 Jul 2021 16:05:01 +0200</pubDate>
+				<guid>https://cestavlakem.cz/category/vlakem-po-evrope/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Slevy a akce</title>
+				<link>https://cestavlakem.cz/category/slevy-a-akce/</link>
+				<pubDate>Thu, 09 May 2019 10:03:00 +0200</pubDate>
+				<guid>https://cestavlakem.cz/category/slevy-a-akce/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Vychytávky a tipy</title>
+				<link>https://cestavlakem.cz/category/vychytavky-a-tipy/</link>
+				<pubDate>Sat, 15 Dec 2018 17:03:43 +0100</pubDate>
+				<guid>https://cestavlakem.cz/category/vychytavky-a-tipy/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

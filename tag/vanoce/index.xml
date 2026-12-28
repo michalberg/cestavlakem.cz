@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Vánoce on Cesta vlakem</title>
+		<link>https://cestavlakem.cz/tag/vanoce/</link>
+		<description>Recent content in Vánoce on Cesta vlakem</description>
+		<generator>Hugo</generator>
+		<language>cs-CZ</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 07 Dec 2017 20:30:12 +0100</lastBuildDate>
+		
+			<atom:link href="https://cestavlakem.cz/tag/vanoce/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Tipy na vánoční dárky pro lidi, co mají rádi vlaky</title>
+				<link>https://cestavlakem.cz/tipy-na-vanocni-darky/</link>
+				<pubDate>Thu, 07 Dec 2017 20:30:12 +0100</pubDate>
+				<guid>https://cestavlakem.cz/tipy-na-vanocni-darky/</guid>
+				<description>&lt;p&gt;Blíží se Vánoce a třeba máte mezi svými blízkými také nějakou milovnici nebo milovníka cestování vlakem. Přinášíme několik tip na dárky, které by mohly takové osobě zcela jistě udělat radost.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

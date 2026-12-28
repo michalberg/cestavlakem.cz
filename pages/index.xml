@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>pages on Cesta vlakem</title>
+		<link>https://cestavlakem.cz/pages/</link>
+		<description>Recent content in pages on Cesta vlakem</description>
+		<generator>Hugo</generator>
+		<language>cs-CZ</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 03 Dec 2017 20:41:29 +0100</lastBuildDate>
+		
+			<atom:link href="https://cestavlakem.cz/pages/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Booking.com</title>
+				<link>https://cestavlakem.cz/booking/</link>
+				<pubDate>Sun, 03 Dec 2017 20:41:29 +0100</pubDate>
+				<guid>https://cestavlakem.cz/booking/</guid>
+				<description>&lt;p&gt;Pokud chcete podpořit tento web, při objednávce na &lt;a href=&#34;https://www.booking.com/index.html?aid=1308100&#34;&gt;booking.com&lt;/a&gt; na tento web přistupujte přes &lt;b&gt;&lt;a href=&#34;https://www.booking.com/index.html?aid=1308100&#34;&gt;tento odkaz&lt;/a&gt;&lt;/b&gt;. Díky!&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>O webu</title>
+				<link>https://cestavlakem.cz/o-webu/</link>
+				<pubDate>Thu, 28 Jul 2016 21:25:06 +0200</pubDate>
+				<guid>https://cestavlakem.cz/o-webu/</guid>
+				<description>&lt;p&gt;Tento web není pro šotouše. Pokud nevíte, kdo je to šotouš, jste tady správně. Milovníci železniční dopravy, kteří jsou nazývání šoutoši, mají stovky webů, na kterých sdílí svou lásku ke kolejím a vše kolem nich. Normálnímu člověku je to však svět naprosto&amp;nbsp;cizí.&lt;/p&gt;&#xA;&lt;p&gt;Tento web je pro všechny, kdo chtějí, musí nebo by rádi jezdili vlakem, ale&amp;nbsp;(zatím) k železnici nemají žádný pozitivní citový vztah. Mají k ní stovky výhrad a stížností, a mnohdy oprávněných. Prostě pro normální lidi.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>vlaky v Evropě on Cesta vlakem</title>
+		<link>https://cestavlakem.cz/tag/vlaky-v-evrope/</link>
+		<description>Recent content in vlaky v Evropě on Cesta vlakem</description>
+		<generator>Hugo</generator>
+		<language>cs-CZ</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 12 May 2017 11:11:18 +0200</lastBuildDate>
+		
+			<atom:link href="https://cestavlakem.cz/tag/vlaky-v-evrope/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Srovnání kvalit českých a zahraničních vlaků</title>
+				<link>https://cestavlakem.cz/srovnani-kvalit-vlaku/</link>
+				<pubDate>Fri, 12 May 2017 11:11:18 +0200</pubDate>
+				<guid>https://cestavlakem.cz/srovnani-kvalit-vlaku/</guid>
+				<description>&lt;p&gt;Podzimní cesta vlakem ze Vsetína do Madridu a zpět umožnila letmé srovnání kvality cestování v několika evropských zemích. Jak vyplývá z následujícího přehledu, železnice v Česku si nevede v mnoha ohledech špatně.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

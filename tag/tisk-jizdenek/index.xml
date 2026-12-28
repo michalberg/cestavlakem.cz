@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>tisk jízdenek on Cesta vlakem</title>
+		<link>https://cestavlakem.cz/tag/tisk-jizdenek/</link>
+		<description>Recent content in tisk jízdenek on Cesta vlakem</description>
+		<generator>Hugo</generator>
+		<language>cs-CZ</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 02 Dec 2017 07:50:09 +0100</lastBuildDate>
+		
+			<atom:link href="https://cestavlakem.cz/tag/tisk-jizdenek/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Musím si jízdenku na vlak do zahraničí vytisknout?</title>
+				<link>https://cestavlakem.cz/tisk/</link>
+				<pubDate>Sat, 02 Dec 2017 07:50:09 +0100</pubDate>
+				<guid>https://cestavlakem.cz/tisk/</guid>
+				<description>&lt;p&gt;Do zahraničí necestuje vlakem člověk tak často jako po domácích tratích. Zatímco vnitrostátní jízdenky, zakoupené přes internet nejen u Českých drah, ale také Regiojetu, Arrivy nebo Leo expressu není potřeba před cestou tisknout a při kontrole se stačí prokázat elektronickou verzí nebo rezervačním kódem, u mezinárodních jízdenek je to trochu složitější. Jak to tedy s tiskem mezinárodních jízdenek je?&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

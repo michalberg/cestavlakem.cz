@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>storno on Cesta vlakem</title>
+		<link>https://cestavlakem.cz/tag/storno/</link>
+		<description>Recent content in storno on Cesta vlakem</description>
+		<generator>Hugo</generator>
+		<language>cs-CZ</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 17 Dec 2017 19:51:25 +0100</lastBuildDate>
+		
+			<atom:link href="https://cestavlakem.cz/tag/storno/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Jak stornovat či vrátit jízdenku u Českých drah?</title>
+				<link>https://cestavlakem.cz/storno-jizdenky/</link>
+				<pubDate>Sun, 17 Dec 2017 19:51:25 +0100</pubDate>
+				<guid>https://cestavlakem.cz/storno-jizdenky/</guid>
+				<description>&lt;p&gt;Po mnoha letech, kdy možnost jednoduchého storna jízdenky nabízeli jen soukromí dopravci, se od roku 2017 k tomuto kroku propracovaly i České dráhy. Základním pravidlem je, že jízdenky je nyní možné vrátit až do času 15 minut před odjezdem vlaku. Podívejme se na podrobnosti, které se k vracení jízdenek vážou.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
