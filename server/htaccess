@@ -19,6 +19,12 @@ RewriteRule \.php$ - [R=404,L]
 # Obrázky, které měly ve WordPressu v názvu diakritiku
 RewriteRule ^(wp-content/uploads/.*)Sn(?:i\xCC\x81|\xC3\xAD)mek(.*)$ /$1Snimek$2 [R=301,L]
 
+# Adresy, které obsluhoval WordPress
+RewriteRule ^feed/?$ /index.xml [R=301,L]
+RewriteRule ^((?:category|tag)/[^/]+)/feed/?$ /$1/index.xml [R=301,L]
+RewriteRule ^storno-jizdenek/?$ /storno-jizdenky/ [R=301,L]
+RewriteRule ^cd-kredit/?$ /cd-kredit-a-elektronicka-penezenka-in-karty-jak-se-lisi/ [R=301,L]
+
 <IfModule mod_deflate.c>
 AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript text/javascript application/json application/xml application/rss+xml image/svg+xml
 </IfModule>
