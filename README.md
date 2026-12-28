@@ -1,6 +1,6 @@
 # cestavlakem.cz
 
-Web Cesta vlakem. Statická stránka postavená na [Hugo](https://gohugo.io/) se vzhledem původního webu (šablona Stone od Joke De Winter, licence GPL), určená pro GitHub Pages. Převedeno z WordPressu v prosinci 2026, adresy článků, rubrik, štítků a obrázků zůstaly stejné.
+Web Cesta vlakem. Statická stránka postavená na [Hugo](https://gohugo.io/) se vzhledem původního webu (šablona Stone od Joke De Winter, licence GPL). Běží na hostingu Webglobe. Převedeno z WordPressu v prosinci 2026, adresy článků, rubrik, štítků a obrázků zůstaly stejné.
 
 ## Struktura
 
@@ -42,4 +42,6 @@ Starší články jsou uložené jako původní HTML z WordPressu, nové stačí
 
 ## Nasazení
 
-Odeslání do větve `main` web sestaví a nasadí na GitHub Pages (`.github/workflows/deploy.yml`).
+Odeslání do větve `main` spustí `.github/workflows/deploy.yml`: Hugo web sestaví, výsledek se uloží do větve `web` a GitHub zavolá https://cestavlakem.cz/nasadit.php. Skript na serveru si hotový web stáhne sám, FTP ani hesla se nepoužívají.
+
+Ve složce `server/` jsou kopie souborů, které se na server nahrávají ručně: `nasadit.php` a `htaccess` (na serveru `.htaccess`). Nasazení je nepřepisuje.
