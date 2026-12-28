@@ -1,0 +1,6 @@
+{{- if partial "ostry.html" . }}{{ with site.Params.adsense }}
+<div class="reklama">
+  <ins class="adsbygoogle" style="display:block" data-ad-client="{{ .client }}" data-ad-slot="{{ .slot }}" data-ad-format="auto"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+{{- end }}{{ end }}

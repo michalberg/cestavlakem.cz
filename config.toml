@@ -1,0 +1,89 @@
+baseURL = "https://cestavlakem.cz/"
+locale = "cs-CZ"
+defaultContentLanguage = "cs"
+title = "Cesta vlakem"
+removePathAccents = true
+capitalizeListTitles = false
+titleCaseStyle = "none"
+canonifyURLs = true
+relativeURLs = false
+
+# Stejné adresy jako dřív ve WordPressu
+[permalinks]
+  posts = "/:slug/"
+
+[taxonomies]
+  category = "category"
+  tag = "tag"
+
+[pagination]
+  pagerSize = 20
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[params]
+  description = "Protože vlakem je to fajn"
+  headerImage = "/wp-content/uploads/2016/07/cropped-460.jpg"
+
+  # Reklamy se vkládají jen do ostrého webu, v místním náhledu ne
+  [params.adsense]
+    client = "ca-pub-7226603407654858"
+    slot = "5781066999"
+
+[[menu.main]]
+  identifier = "o-webu"
+  name = "O webu"
+  url = "/o-webu/"
+  weight = 10
+[[menu.main]]
+  identifier = "booking"
+  name = "Booking.com"
+  url = "https://www.booking.com/index.html?aid=1308100"
+  weight = 20
+[[menu.main]]
+  identifier = "interrail-eu"
+  name = "Interrail.eu"
+  url = "https://www.awin1.com/cread.php?s=559519&v=6005&q=272461&r=411251"
+  weight = 30
+[[menu.main]]
+  identifier = "flixbus"
+  name = "Flixbus"
+  url = "http://tc.tradetracker.net/?c=26512&m=1168231&a=294692&r=&u="
+  weight = 40
+
+# Výběr odkazů Další články pod článkem
+[related]
+  threshold = 1
+  includeNewer = true
+  toLower = true
+  [[related.indices]]
+    name = "tag"
+    weight = 100
+  [[related.indices]]
+    name = "category"
+    weight = 40
+
+# Google Analytics: doplnit měřicí ID ve tvaru G-XXXXXXXXXX
+[services.googleAnalytics]
+  ID = ""
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+# Obrázky zůstávají na původních adresách, hlavní fotky z nich Hugo i zmenšuje
+[[module.mounts]]
+  source = "static"
+  target = "static"
+[[module.mounts]]
+  source = "assets"
+  target = "assets"
+[[module.mounts]]
+  source = "static/wp-content/uploads"
+  target = "assets/obrazky"
+[[module.mounts]]
+  source = "layouts"
+  target = "layouts"
+[[module.mounts]]
+  source = "content"
+  target = "content"

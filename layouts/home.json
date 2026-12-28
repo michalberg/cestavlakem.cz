@@ -1,0 +1,1 @@
+{{- $c := slice }}{{ range where site.RegularPages "Section" "in" (slice "posts" "pages") }}{{ $c = $c | append (dict "titulek" .Title "adresa" .Permalink "obsah" (.Plain | htmlUnescape)) }}{{ end }}{{ $c | jsonify }}

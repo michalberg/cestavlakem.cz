@@ -1,0 +1,12 @@
+{{ define "main" }}
+<article class="page hentry no-post-thumbnail post-single">
+  <header class="entry-header"><h1 class="entry-title">{{ .Title }}</h1></header>
+  <div class="entry-content">
+    <form role="search" class="search-form">
+      <input type="search" class="search-field" id="hledani-pole" name="q" placeholder="Hledat &hellip;" aria-label="Hledat" data-index="{{ "index.json" | absURL }}" autofocus>
+    </form>
+    <div id="hledani-vysledky" class="hledani-vysledky" aria-live="polite"></div>
+  </div>
+</article>
+{{ end }}
+{{ define "skripty" }}<script src="{{ (resources.Get "js/hledani.js" | minify | fingerprint).Permalink }}" defer></script>{{ end }}

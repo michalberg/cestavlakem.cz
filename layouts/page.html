@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{- $clanek := eq .Section "posts" }}
+<article class="{{ if $clanek }}post type-post status-publish format-standard{{ else }}page type-page status-publish{{ end }} hentry {{ if .Params.cover.image }}has-post-thumbnail{{ else }}no-post-thumbnail{{ end }} post-single">
+  <header class="entry-header">
+    {{- if $clanek }}
+    <div class="entry-meta"><span class="entry-date"><a href="{{ .Permalink }}" rel="bookmark"><time datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "2.1.2006" }}</time></a></span></div>
+    {{- end }}
+    <h1 class="entry-title">{{ .Title }}</h1>
+  </header>
+  {{ partial "obrazek.html" . }}
+  {{- if $clanek }}{{ partial "reklama.html" . }}{{ end }}
+  <div class="entry-content"{{ if $clanek }} style="margin-top:15px"{{ end }}>
+    {{ .Content }}
+    {{- if $clanek }}{{ partial "dalsi-clanky.html" . }}{{ end }}
+  </div>
+  {{- if $clanek }}
+  <footer class="entry-footer">
+    <div class="entry-meta">
+      <p><span class="meta-title">Rubriky</span> <span class="meta-links">{{ range $i, $t := .GetTerms "category" }}{{ if $i }}, {{ end }}<a href="{{ .Permalink }}" rel="category tag">{{ .LinkTitle }}</a>{{ end }}</span></p>
+      {{- with .GetTerms "tag" }}
+      <p><span class="meta-title">Štítky</span> <span class="meta-links">{{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ .Permalink }}" rel="tag">{{ .LinkTitle }}</a>{{ end }}</span></p>
+      {{- end }}
+    </div>
+    <div class="entry-author"><div class="author-description"><h3 class="author vcard">{{ .Params.author }}</h3></div></div>
+  </footer>
+  {{- end }}
+</article>
+{{- if $clanek }}
+<nav class="navigation post-navigation" aria-label="Další články">
+  <div class="nav-links">
+    {{- with .PrevInSection }}<a href="{{ .Permalink }}" rel="prev"><span class="previous genericon genericon-previous"></span> {{ .Title }}</a>{{ end }}
+    {{- with .NextInSection }}<a href="{{ .Permalink }}" rel="next">{{ .Title }} <span class="next genericon genericon-next"></span></a>{{ end }}
+  </div>
+</nav>
+{{- end }}
+{{ end }}

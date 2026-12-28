@@ -1,0 +1,2 @@
+{{- /* Reklamy, měření a vyhledávače jen na skutečné doméně */ -}}
+{{- return (and hugo.IsProduction (eq (urls.Parse site.BaseURL).Hostname "cestavlakem.cz")) -}}

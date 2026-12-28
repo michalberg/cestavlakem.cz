@@ -1,0 +1,6 @@
+{{ define "main" }}
+<header class="archive-header">
+  <h1 class="archive-title">{{ with .Data.Singular }}<span class="title-meta">{{ if eq . "tag" }}Štítek:{{ else }}Rubrika:{{ end }}</span> {{ end }}{{ .Title }}</h1>
+</header>
+{{ partial "vypis.html" (.Paginate .RegularPages) }}
+{{ end }}

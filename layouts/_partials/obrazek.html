@@ -1,0 +1,9 @@
+{{- with .Params.cover.image }}
+{{- $soubor := strings.TrimPrefix "/wp-content/uploads" (urls.Parse .).Path }}
+{{- with resources.Get (printf "obrazky%s" $soubor) }}
+{{- $m := .Fit "700x700 q82" }}{{ $v := .Fit "1400x1400 q80" }}
+<div class="entry-image {{ if gt .Width .Height }}landscape{{ else }}portrait{{ end }}">
+  <img width="{{ $m.Width }}" height="{{ $m.Height }}" src="{{ $m.Permalink }}"{{ if gt $v.Width $m.Width }} srcset="{{ $m.Permalink }} {{ $m.Width }}w, {{ $v.Permalink }} {{ $v.Width }}w" sizes="(max-width: {{ $m.Width }}px) 100vw, {{ $m.Width }}px"{{ end }} alt="" loading="lazy">
+</div>
+{{- else }}{{ errorf "Chybí obrázek %s" $soubor }}{{ end }}
+{{- end }}

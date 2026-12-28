@@ -1,0 +1,12 @@
+/* Doplňky k původní šabloně Stone */
+.entry-image img { height: auto; }
+.reklama { margin-top: 15px; }
+.hledani-vysledky { margin-top: 1.5em; }
+.hledani-vysledky { clear: both; padding-top: 1.5em; margin-top: 0; }
+.widget_search .widget_categories { clear: both; padding-top: 1em; }
+.search-form .screen-reader-text:not(:focus) { left: 0; width: 1px; height: 1px; padding: 0; border: 0; }
+.dalsi-clanky h3 { padding: 15px 0 9px; }
+.dalsi-clanky ul { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 40px; margin: 0 0 18px; padding: 0; list-style: none; }
+.dalsi-clanky li { display: flow-root; margin: 0; padding: 0; }
+.dalsi-clanky img { float: left; width: 75px; height: 75px; margin: 0 10px 0 0; }
+@media (max-width: 599px) { .dalsi-clanky ul { grid-template-columns: 1fr; } }

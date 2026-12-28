@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="page hentry no-post-thumbnail post-single">
+  <header class="entry-header"><h1 class="entry-title">{{ .Title }}</h1></header>
+  <div class="entry-content">
+    {{- range (where site.RegularPages "Section" "posts").GroupByDate "2006" }}
+    <h2>{{ .Key }}</h2>
+    <ul>{{ range .Pages }}<li>{{ .Date.Format "2.1." }} <a href="{{ .Permalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+    {{- end }}
+  </div>
+</article>
+{{ end }}

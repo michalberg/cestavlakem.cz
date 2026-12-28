@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html class="no-js" lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ if .IsHome }}{{ site.Title }} – {{ site.Params.description }}{{ else }}{{ .Title }} – {{ site.Title }}{{ end }}</title>
+  {{- $popis := site.Params.description }}{{ if and .IsPage .Summary }}{{ $popis = .Summary | plainify | htmlUnescape | chomp | truncate 200 }}{{ end }}
+  <meta name="description" content="{{ $popis }}">
+  <meta name="B-verify" content="1a8fb1610af0c17842946e58268f44b86f0170ae">
+  <meta name="tradetracker-site-verification" content="a10a9298b2eb931cca27d543e9251a3cc7a6ea55">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:site_name" content="{{ site.Title }}">
+  <meta property="og:title" content="{{ .Title }}">
+  <meta property="og:description" content="{{ $popis }}">
+  <meta property="og:type" content="{{ if eq .Section "posts" }}article{{ else }}website{{ end }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:image" content="{{ (or .Params.cover.image site.Params.headerImage) | absURL }}">
+  {{- with .OutputFormats.Get "rss" }}
+  <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .Permalink }}">
+  {{- end }}
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,800,300italic,600italic&amp;subset=latin,latin-ext">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:700&amp;subset=latin,latin-ext">
+  {{- $css := slice }}{{ range slice "wp-bloky" "genericons" "stone" "web" }}{{ $css = $css | append (resources.Get (printf "css/%s.css" .)) }}{{ end }}
+  {{- $css = $css | resources.Concat "css/styl.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.Permalink }}">
+  {{- if not (partial "ostry.html" .) }}
+  <meta name="robots" content="noindex">
+  {{- end }}
+  {{- if partial "ostry.html" . }}{{ with site.Params.adsense.client }}
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ . }}" crossorigin="anonymous"></script>
+  {{- end }}{{ partial "google_analytics.html" . }}{{ end }}
+</head>
+<body class="{{ if .IsPage }}{{ if eq .Section "posts" }}single single-post{{ else }}page{{ end }} group-blog header-image singular{{ else }}{{ if .IsHome }}home blog front-page{{ else }}archive{{ end }} group-blog header-image list-view{{ end }}">
+<div id="wrapper" class="hfeed site">
+  <a class="screen-reader-text skip-link" href="#main">Přejít k obsahu</a>
+  <div class="site-header-image">
+    <a href="{{ site.Home.Permalink }}" rel="home"><img class="site-header-image-img" src="{{ site.Params.headerImage | absURL }}" width="1260" height="300" alt="{{ site.Title }}"></a>
+  </div>
+  <header id="masthead" class="site-header">
+    <div class="site-header-container">
+      <div class="header-title">
+        <a class="home-link" href="{{ site.Home.Permalink }}" rel="home"><h1 class="site-title">{{ site.Title }}</h1></a>
+      </div>
+      <div class="header-nav">
+        <nav id="site-navigation" class="navigation main-navigation">
+          <button class="menu-toggle">Menu</button>
+          <ul class="nav-menu">
+            {{- range site.Menus.main }}
+            <li class="menu-item"><a href="{{ .URL | absURL }}">{{ .Name }}</a></li>
+            {{- end }}
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="site-main">
+    {{- block "main" . }}{{ end }}
+  </main>
+  <aside id="sidebar-primary" class="sidebar sidebar-primary">
+    <div class="widget-wrapper">
+      <div class="widget widget_recent_entries">
+        <h3 class="widget-title">Nejnovější příspěvky</h3>
+        <ul>
+          {{- range first 5 (where site.RegularPages "Section" "posts") }}
+          <li><a href="{{ .Permalink }}">{{ .Title }}</a></li>
+          {{- end }}
+        </ul>
+      </div>
+      <div class="widget widget_categories">
+        <h3 class="widget-title">Rubriky</h3>
+        <ul>
+          {{- range site.Taxonomies.category.Alphabetical }}
+          <li class="cat-item"><a href="{{ .Page.Permalink }}">{{ .Page.LinkTitle }}</a></li>
+          {{- end }}
+        </ul>
+      </div>
+      <div class="widget widget_search">
+        <h3 class="widget-title">Hledání</h3>
+        <form role="search" class="search-form" action="{{ "hledani/" | absURL }}">
+          <input type="search" class="search-field" placeholder="Hledat &hellip;" name="q" aria-label="Hledat">
+          <input class="screen-reader-text" type="submit" value="Hledat">
+        </form>
+        <div class="widget_categories">
+          <ul>
+            <li><a href="{{ "archiv/" | absURL }}">Archiv článků</a></li>
+            <li><a href="https://www.facebook.com/cestavlakem/">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </aside>
+  <aside id="sidebar-secondary" class="sidebar sidebar-secondary"><div class="widget-wrapper"></div></aside>
+  <footer id="colophon" class="site-info">
+    <div class="colophon-credits">
+      <p>Publikováno pod svobodnou licencí <a href="https://creativecommons.org/licenses/by/3.0/cz/">Uveďte původ 3.0 Česká republika</a></p>
+      <p>Šablona Stone by <a href="http://www.jokedewinter.co.uk" rel="external">Joke De Winter Ltd</a></p>
+    </div>
+    <div class="colophon-menu">
+      <ul class="menu">
+        {{- range site.Menus.main }}
+        <li class="menu-item"><a href="{{ .URL | absURL }}">{{ .Name }}</a></li>
+        {{- end }}
+      </ul>
+    </div>
+  </footer>
+</div>
+<script src="{{ (resources.Get "js/menu.js" | minify | fingerprint).Permalink }}" defer></script>
+{{ block "skripty" . }}{{ end }}
+</body>
+</html>

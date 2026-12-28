@@ -1,0 +1,6 @@
+{{ define "main" }}
+<article class="page hentry no-post-thumbnail post-single">
+  <header class="entry-header"><h1 class="entry-title">{{ if eq .Data.Singular "tag" }}Štítky{{ else }}Rubriky{{ end }}</h1></header>
+  <div class="entry-content"><ul>{{ range .Data.Terms.Alphabetical }}<li><a href="{{ .Page.Permalink }}">{{ .Page.LinkTitle }}</a></li>{{ end }}</ul></div>
+</article>
+{{ end }}

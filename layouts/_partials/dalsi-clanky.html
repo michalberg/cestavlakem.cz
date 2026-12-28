@@ -1,0 +1,17 @@
+{{- $ostatni := where (where site.RegularPages "Section" "posts") "Permalink" "ne" .Permalink }}
+{{- $dalsi := first 4 ($ostatni.Related .) }}
+{{- if lt (len $dalsi) 4 }}{{ $dalsi = first 4 (union $dalsi $ostatni) }}{{ end }}
+{{- with $dalsi }}
+<div class="dalsi-clanky">
+  <h3>Další články</h3>
+  <ul>
+    {{- range . }}
+    <li>
+      {{- with .Params.cover.image }}
+      {{- $soubor := strings.TrimPrefix "/wp-content/uploads" (urls.Parse .).Path }}
+      {{- with resources.Get (printf "obrazky%s" $soubor) }}{{ $n := .Fill "150x150 q80" }}<img src="{{ $n.Permalink }}" width="75" height="75" alt="" loading="lazy">{{ end }}
+      {{- end }}<a href="{{ .Permalink }}">{{ .Title }}</a></li>
+    {{- end }}
+  </ul>
+</div>
+{{- end }}

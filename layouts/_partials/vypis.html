@@ -1,0 +1,31 @@
+{{- range .Pages }}
+<article class="post type-post status-publish format-standard hentry {{ if .Params.cover.image }}has-post-thumbnail{{ else }}no-post-thumbnail{{ end }} post-excerpt">
+  <header class="entry-header">
+    <div class="entry-meta">
+      <span class="entry-date"><a href="{{ .Permalink }}" rel="bookmark"><time datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date.Format "2.1.2006" }}</time></a> </span>
+      <span class="cat-links">{{ range $i, $t := .GetTerms "category" }}{{ if $i }}, {{ end }}<a href="{{ .Permalink }}" rel="category tag">{{ .LinkTitle }}</a>{{ end }}</span>
+    </div>
+    <h3 class="entry-title"><a href="{{ .Permalink }}" rel="bookmark">{{ .Title }}</a></h3>
+  </header>
+  {{ partial "obrazek.html" . }}
+  {{ partial "reklama.html" . }}
+  <div class="entry-content" style="margin-top:15px">
+    {{- if in .RawContent "<!--more-->" }}
+    {{ .Summary }}
+    <div><a href="{{ .Permalink }}" class="more-link">Více <span class="screen-reader-text">{{ .Title }}</span></a></div>
+    {{- else }}
+    {{ .Content }}
+    {{- end }}
+  </div>
+</article>
+{{- end }}
+{{- if gt .TotalPages 1 }}
+<nav class="navigation paging-navigation" aria-label="Stránkování">
+  <div class="pagination loop-pagination">
+    {{- if .HasPrev }}<a class="prev page-numbers" href="{{ .Prev.URL | absURL }}">&larr; Předchozí</a> {{ end }}
+    {{- $tato := .PageNumber }}
+    {{- range .Pagers }}{{ if eq .PageNumber $tato }}<span class="page-numbers current" aria-current="page">{{ .PageNumber }}</span> {{ else }}<a class="page-numbers" href="{{ .URL | absURL }}">{{ .PageNumber }}</a> {{ end }}{{ end }}
+    {{- if .HasNext }}<a class="next page-numbers" href="{{ .Next.URL | absURL }}">Další &rarr;</a>{{ end }}
+  </div>
+</nav>
+{{- end }}
